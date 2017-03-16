@@ -3,9 +3,9 @@
 Below are the screens of the game and how they connect to each other. For a full overview of the game's interface and how these screens can be interacted with by the player, see [User Interface](User-Interface).
 
 * [Splash Screen](#splashscreen)
-* Main Menu
+* [Main Menu](#main-menu)
 * Options
-* Main-Game
+* [Main-Game](#main-game)
 * High-score
 * Credits
 
