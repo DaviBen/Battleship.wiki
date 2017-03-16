@@ -1,6 +1,6 @@
 # Flow of Battleship's Game Screens
 
-* [Splash Screen](#SplashScreen)
+* [Splash Screen](#splashscreen)
 * Main Menu
 * Options
 * Main-Game
