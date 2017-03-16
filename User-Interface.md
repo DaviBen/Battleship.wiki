@@ -25,5 +25,5 @@
 
 # Game control
 - Allow user to use mouse to pick a ship to attack enemy in current round
-> 1-5 is the number of ship on the map
-- Allow user to click 1-5 on the keyboard to pick the corresponding ship on their side
+> 1 will be smallest ship and the highest numnber will be the biggest ship on map
+- Allow user to click number keys 1-5 on the keyboard to pick the corresponding ship on their side
