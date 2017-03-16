@@ -10,7 +10,7 @@
 - External link, such as giving feedback or contact details of developers.
 
 # Screen of the game
-- Score of the playess and AI gained in the battle
+- Score of the player and AI gained in the battle
 - Show the "bullet" when the ship is attacking other player
 - Play music when the play is shooting the "bullet" 
 - Play music when the "bullet" is missed, and show graphic when missed.
