@@ -18,8 +18,8 @@
 
 # The effect during battle
 > These setting can be turn off at main menu
-> Play the effect on the right time during battle
 - Show the "bullet" when the ship is attacking other player
+> Play the effect on the right time during battle
 - Play music when the player is shooting the "bullet" 
 - Play music when the "bullet" is missed, and show graphic when missed.
 - Play music when the "bullet" is hit, and raise up the score 
