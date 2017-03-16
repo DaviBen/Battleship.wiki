@@ -2,7 +2,7 @@
 - Guide user/play to other screen once a button been clicked 
 - Play background music once player start the game
 - Play music once player touch the button/click the button
-- Mute for the background music
+- Mute for the background music or the effect music
 - Introduction of the game, showing difference graphics of the game
 - How to play the game
 - History of the game
@@ -17,7 +17,13 @@
 - Reset button which allow user restart the game (score and ships will be re-generate)
 
 # The effect during battle
+> These setting can be turn off at main menu
 - Show the "bullet" when the ship is attacking other player
 - Play music when the player is shooting the "bullet" 
 - Play music when the "bullet" is missed, and show graphic when missed.
 - Play music when the "bullet" is hit, and raise up the score 
+
+# Game control
+- Allow user to use mouse to pick a ship to attack enemy in current round
+> 1-5 is the number of ship on the map
+- Allow user to click 1-5 on the keyboard to pick the corresponding ship on their side
