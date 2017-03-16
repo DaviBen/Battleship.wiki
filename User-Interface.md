@@ -7,7 +7,8 @@
 - How to play the game
 - History of the game
 - Option button, allow user to change the difficulties, size of the map in the game, etc..
-- External link, such as giving feedback or contact details of developers.
+> Slack or facebook page
+- External links, such as giving feedback or contact details of developers.
 
 # Screen of the game
 - Score of the player and AI gained in the battle
