@@ -10,10 +10,10 @@ Below are the screens of the game and how they connect to each other. For a full
 * Credits
 
 ## SplashScreen
-![Splash screen](resource/images/Battleship-Game-Screen.png)
+![Splash screen](resource/images/Battleship-Splash-Screen.png)
 
 ## Main Menu
-![Main Menu Screen](http://i63.tinypic.com/21o78ux.png)
+![Main Menu Screen](resource/images/Battleship-Main-Menu.png)
 
 ## Main-Game
-![Battle ship game screen](http://i63.tinypic.com/23lyux2.png)
+![Battle Ship Game Screen](resource/images/Battleship-Game-Screen.png)
