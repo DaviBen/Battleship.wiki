@@ -1,5 +1,4 @@
-## Images 
-Graphics for
+## Required Images 
 - Title for menu screen
 - Menu screen background
 - Menu buttons (start game, high score, how to play, options)
