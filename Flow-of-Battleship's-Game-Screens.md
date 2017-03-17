@@ -1,4 +1,4 @@
-# Flow of Battleship's Game Screens
+# Battleship's Game Screens
 
 Below are the screens of the game and how they connect to each other. For a full overview of the game's interface and how these screens can be interacted with by the player, see [User Interface](User-Interface).
 
@@ -26,3 +26,14 @@ Below are the screens of the game and how they connect to each other. For a full
 
 ## Credits
 ![Matthew, Ben, Shan, Chloe](resource/images/Battleship-Credits.png)
+
+# Flow of these screens
+Below the flow of these screens.
+1. [Main-Game](#main-game)
+2. [Options](#options)
+5. [Main-Game with tutorial prompts](#main-game)
+
+![Main Menu Screen](resource/images/Battleship-Main-Menu2.png)
+![Main Game Screen](resource/images/Battleship-Options2.png)
+![Main Game Screen](resource/images/Battleship-Game-Screen2.png)
+![Main Menu Screen](resource/images/Battleship-Highscores2.png)
