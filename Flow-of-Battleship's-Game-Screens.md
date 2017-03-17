@@ -28,14 +28,14 @@ Below are the screens of the game and how they connect to each other. For a full
 ![Matthew, Ben, Shan, Chloe](resource/images/Battleship-Credits.png)
 
 # Flow of these screens
-Below the flow of these screens.
+Below the flow of these screens. These are the index numbers found on the images below:
 1. [Main-Game](#main-game)
 2. [Options](#options)
 3. [Main Menu](#main-menu)
 4. [Options](#options)
 5. [Main-Game with tutorial prompts](#main-game)
 
-![Main Menu Screen](resource/images/Battleship-Main-Menu2.png | width=50)
+![Main Menu Screen](resource/images/Battleship-Main-Menu2.png)
 ![Main Game Screen](resource/images/Battleship-Options2.png)
 ![Main Game Screen](resource/images/Battleship-Game-Screen2.png)
 ![Main Menu Screen](resource/images/Battleship-Highscores2.png)
