@@ -13,13 +13,16 @@ Below are the screens of the game and how they connect to each other. For a full
 ![Splash screen](resource/images/Battleship-Splash-Screen.png)
 
 ## Main Menu
-![Main Menu Screen](resource/images/Battleship-Main-Menu.png)
+![Main Menu Screen](resource/images/Battleship-Main-Menu1.png)
 
 ## Options
+![Options Screen](resource/images/Battleship-Options.png)
 
 ## Main-Game
 ![Battle Ship Game Screen](resource/images/Battleship-Game-Screen.png)
 
 ## High-scores
+![High-scores Screen](resource/images/Battleship-Highscores.png)
 
 ## Credits
+![Matthew, Ben, Shan, Chloe](resource/images/Battleship-Credits.png)
