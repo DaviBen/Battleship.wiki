@@ -4,10 +4,10 @@ Below are the screens of the game and how they connect to each other. For a full
 
 * [Splash Screen](#splashscreen)
 * [Main Menu](#main-menu)
-* Options
+* [Options](#options)
 * [Main-Game](#main-game)
-* High-score
-* Credits
+* [High-scores](#high-scores)
+* [Credits](#credits)
 
 ## SplashScreen
 ![Splash screen](resource/images/Battleship-Splash-Screen.png)
@@ -15,5 +15,11 @@ Below are the screens of the game and how they connect to each other. For a full
 ## Main Menu
 ![Main Menu Screen](resource/images/Battleship-Main-Menu.png)
 
+## Options
+
 ## Main-Game
 ![Battle Ship Game Screen](resource/images/Battleship-Game-Screen.png)
+
+## High-scores
+
+## Credits
