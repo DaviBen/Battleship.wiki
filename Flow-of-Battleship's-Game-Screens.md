@@ -31,9 +31,10 @@ Below are the screens of the game and how they connect to each other. For a full
 Below the flow of these screens.
 1. [Main-Game](#main-game)
 2. [Options](#options)
+3. [Main Menu](#main-menu)
+4. [Options](#options)
 5. [Main-Game with tutorial prompts](#main-game)
 
-<img src="resource/images/Battleship-Main-Menu2.png" alt="Main Menu Screen" width="70" height="70"/>
 ![Main Menu Screen](resource/images/Battleship-Main-Menu2.png | width=50)
 ![Main Game Screen](resource/images/Battleship-Options2.png)
 ![Main Game Screen](resource/images/Battleship-Game-Screen2.png)
