@@ -33,7 +33,7 @@ Below the flow of these screens.
 2. [Options](#options)
 5. [Main-Game with tutorial prompts](#main-game)
 
-![Main Menu Screen](resource/images/Battleship-Main-Menu2.png)
+![Main Menu Screen](resource/images/Battleship-Main-Menu2.png | width=50)
 ![Main Game Screen](resource/images/Battleship-Options2.png)
 ![Main Game Screen](resource/images/Battleship-Game-Screen2.png)
 ![Main Menu Screen](resource/images/Battleship-Highscores2.png)
