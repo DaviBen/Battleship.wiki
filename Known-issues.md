@@ -13,8 +13,8 @@
 * In Player.vb, GetShipEnumerator and GetEnumerator are identical. One can be deleted but code needs to be checked to make sure the deleted function isn't called elsewhere
 
 # Comments
-##TODO
+## TODO
 
-##BUG
+## BUG
 
-##FIXME
+## FIXME
