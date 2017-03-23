@@ -1,6 +1,6 @@
 Welcome to the Battleship wiki!
 
-Developers, for a list of bugs visit: [Known Issues](Known-issues)
+Developers, for a list of bugs visit [Known Issues](Known-issues), or the full file list go to [the file list](File-List).
 
 ## [Credits](The-team):
 
