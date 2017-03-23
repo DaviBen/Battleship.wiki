@@ -2,6 +2,8 @@
 
 ## Game Play
 ### Main Menu
+### Set-up screen
+* Clarify refresh button
 ### In-Game
 
 
