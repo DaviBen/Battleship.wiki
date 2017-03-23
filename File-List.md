@@ -1,3 +1,5 @@
+A list of all the files included in the BattleShip game
+
 ### DeploymentContoller
 	Controls the players actions during the deployment phase
 	Includes handling user input, moving ships on the grid, changing the direction of ships, drawing the ships to the
