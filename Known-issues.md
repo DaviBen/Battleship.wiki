@@ -6,6 +6,9 @@
 * Clicking vertical position doesn't work
 * Play button sometimes doesn't work because ship is moved off board when play button is clicked, stopping the game from being able to start
 
+## In-Game
+* If the player/AI hit a ship, they get an unlimited amount of shots until the miss
+
 # Comments
 ##TODO
 
