@@ -1,6 +1,4 @@
-# Battleship
-
-## The Team:
+# The Team:
 ### Ben Davies:
 - 100614799@student.swin.edu.au
 ### Matthew Ward: 
