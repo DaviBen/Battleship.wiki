@@ -2,7 +2,7 @@ Welcome to the Battleship wiki!
 
 Developers, for a list of bugs visit: [Known Issues](Known-issues)
 
-## [Team Credits](The-team):
+## [Credits](The-team):
 
 ### Ben Davies:
     100614799@student.swin.edu.au
