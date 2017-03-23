@@ -9,6 +9,9 @@
 ## In-Game
 * If the player/AI hit a ship, they get an unlimited amount of shots until the miss
 
+## In-Code
+* In Player.vb, GetShipEnumerator and GetEnumerator are identical. One can be deleted but code needs to be checked to make sure the deleted function isn't called elsewhere
+
 # Comments
 ##TODO
 
