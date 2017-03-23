@@ -1,5 +1,7 @@
 Welcome to the Battleship wiki!
 
+Developers, for a list of bugs visit: [Known Issues](Known-issues)
+
 ## The Team:
 
 ### Ben Davies:
