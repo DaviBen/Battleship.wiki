@@ -1,6 +1,7 @@
 # Extensions & Features
 
 ## Game Play
+* Multiplayer
 ### Main Menu
 * Bigger buttons
 ### Set-up screen
