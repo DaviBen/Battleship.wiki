@@ -1,6 +1,5 @@
 # Extensions & Features
 
-* Fullscreen mode
 ## Game Play
 * Multiplayer
 ### Main Menu
@@ -9,7 +8,7 @@
 ### Set-up screen
 * Clarify refresh button
 ### In-Game
-
+* Fullscreen mode
 
 ## Assets
 ### Sounds
