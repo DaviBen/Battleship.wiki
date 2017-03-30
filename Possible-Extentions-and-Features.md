@@ -1,12 +1,13 @@
 # Extensions & Features
 
+* Fullscreen mode
 ## Game Play
 * Multiplayer
 ### Main Menu
 * Bigger buttons
+* Instructions
 ### Set-up screen
 * Clarify refresh button
-* Button to rotate ships
 ### In-Game
 
 
