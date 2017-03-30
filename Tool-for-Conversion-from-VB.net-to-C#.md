@@ -1,8 +1,8 @@
-#Tool for conversion 
+# Tool for conversion 
 - Visual Studio Community 2015
 - SharpDevelop4.4
 
-#Method
+# Method
 SharpDevelop4.4 is a SDK and compiler that allow user to convert the entire project to C# from VB.net. Since the vb.net project that we had does not contain any solution file, therefore, using Visual Studio to create a project from existing code then it will generate a solution for the VB.net code.
 
 
