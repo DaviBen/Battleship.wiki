@@ -13,5 +13,5 @@
 ### DevelopFusion
 3. DevelopFusion is a website based online tool, which allow user to convert VB.net code into C# by copy and paste the code onto the website. However, it only allow to convert signal file each time and the conversion speed is slow.
 
-Based on the feature described above, our team will use the tool above to do conversion and compare the results. This is because there has no guarantee that conversion is 100% correct, so it is a good practice to compare those results. 
+Based on the feature described above, our team will mainly use Instant C# and SharpDevelop to do conversion and compare the results. This is because there has no guarantee that conversion is 100% correct, so it is a recommendation to compare two results from conversion to improve the quality of the codes. 
 
