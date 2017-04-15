@@ -6,6 +6,7 @@
 * Clicking vertical rotate makes all ships apart from Ship #2 disapear. #2 doesn't move
 * Play button disapears when all ships aren't present
 * Can't change the difficulty rating of the AI, stays on hard permanently
+* Up arrow button is not working properly while user use mouse to click it
 
 ## In-Game
 * [Minor] Game refers to player as enemy when they ships are destroyed
